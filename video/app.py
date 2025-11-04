@@ -501,9 +501,6 @@ async def generatevip(request: Request):
             print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [go] trying to generate oil...')
             logging.info(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [go] trying to generate oil...')
 
-
-            req_image_path = prompt_to_filename(req_data["image_prompt"])
-
             print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [go] req_data["req_path"]: {req_data["req_path"]}')
             logging.info(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [go] req_data["req_path"]: {req_data["req_path"]}')
 
